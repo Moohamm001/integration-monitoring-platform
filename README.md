@@ -13,7 +13,7 @@ npm ci
 npm run demo
 ```
 
-ตัวอย่างมี 14 แถวทั้งสองฝั่ง แต่ขาด demo-moka และมี demo-soap ซ้ำ จึงได้ mismatch และ matched_count เท่ากับ 13 ถ้าต้องการลองกรณีที่ตรงกัน ใช้คำสั่งด้านล่าง
+ตัวอย่างมี 14 แถวทั้งสองฝั่ง แต่ขาด demo-moka และมี demo-soap ซ้ำ จึงได้ mismatch และ matched_count เท่ากับ 12 เพราะแถวที่มี ID ซ้ำจะไม่นับเป็นคู่ที่ตรงกัน ถ้าต้องการลองกรณีที่ตรงกัน ใช้คำสั่งด้านล่าง
 
 ```sh
 node dist/src/cli.js fixtures/manifest.json --receipt fixtures/match.json --checked-at 2026-12-26T10:10:00Z
