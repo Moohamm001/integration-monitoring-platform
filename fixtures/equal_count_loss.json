@@ -1,0 +1,78 @@
+{
+  "receipt_id": "mock-loss-001",
+  "run_id": "synthetic-catalog-001",
+  "source": "mock_destination_readback",
+  "observed_at": "2026-12-26T10:05:00Z",
+  "rows": [
+    {
+      "id": "demo-beans",
+      "price_thb": 190,
+      "category": "coffee"
+    },
+    {
+      "id": "demo-filter",
+      "price_thb": 85,
+      "category": "coffee"
+    },
+    {
+      "id": "demo-soap",
+      "price_thb": 45,
+      "category": "home"
+    },
+    {
+      "id": "demo-tissue",
+      "price_thb": 60,
+      "category": "home"
+    },
+    {
+      "id": "demo-bag",
+      "price_thb": 100,
+      "category": "home"
+    },
+    {
+      "id": "demo-box",
+      "price_thb": 120,
+      "category": "storage"
+    },
+    {
+      "id": "demo-rack",
+      "price_thb": 240,
+      "category": "storage"
+    },
+    {
+      "id": "demo-mug",
+      "price_thb": 75,
+      "category": "coffee"
+    },
+    {
+      "id": "demo-cloth",
+      "price_thb": 50,
+      "category": "home"
+    },
+    {
+      "id": "demo-bottle",
+      "price_thb": 130,
+      "category": "home"
+    },
+    {
+      "id": "demo-brush",
+      "price_thb": 35,
+      "category": "home"
+    },
+    {
+      "id": "demo-basket",
+      "price_thb": 150,
+      "category": "storage"
+    },
+    {
+      "id": "demo-tray",
+      "price_thb": 95,
+      "category": "storage"
+    },
+    {
+      "id": "demo-soap",
+      "price_thb": 45,
+      "category": "home"
+    }
+  ]
+}

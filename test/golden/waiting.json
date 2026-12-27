@@ -1,0 +1,12 @@
+{
+	"run_id": "synthetic-catalog-001",
+	"checked_at": "2026-12-26T10:10:00Z",
+	"expected_count": 14,
+	"observed_count": null,
+	"transport": "accepted",
+	"verification": "waiting",
+	"exceptions": [],
+	"receipt_id": null,
+	"observed_at": null,
+	"matched_count": null
+}

@@ -1,0 +1,23 @@
+{
+	"name": "integration-monitoring-platform",
+	"private": true,
+	"version": "0.2.0",
+	"type": "module",
+	"engines": {
+		"node": ">=24"
+	},
+	"scripts": {
+		"build": "tsc",
+		"typecheck": "tsc --noEmit",
+		"test": "npm run build && node --test dist/test/*.js",
+		"lint": "biome lint src test",
+		"demo": "npm run build && node dist/src/cli.js fixtures/manifest.json --receipt fixtures/equal_count_loss.json --checked-at 2026-12-26T10:10:00Z",
+		"examples": "npm run build && node dist/src/examples.js",
+		"benchmark": "npm run build && node dist/src/benchmark.js"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.12",
+		"@types/node": "^24.19.5",
+		"typescript": "^5.9.3"
+	}
+}

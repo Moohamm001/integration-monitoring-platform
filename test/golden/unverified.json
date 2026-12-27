@@ -1,0 +1,17 @@
+{
+	"run_id": "synthetic-catalog-001",
+	"checked_at": "2026-12-26T10:15:00Z",
+	"expected_count": 14,
+	"observed_count": null,
+	"transport": "accepted",
+	"verification": "unverified",
+	"exceptions": [
+		{
+			"kind": "missing_receipt",
+			"detail": "deadline elapsed without independent read-back"
+		}
+	],
+	"receipt_id": null,
+	"observed_at": null,
+	"matched_count": null
+}

@@ -1,0 +1,23 @@
+{
+	"run_id": "synthetic-catalog-001",
+	"checked_at": "2026-12-26T10:10:00Z",
+	"expected_count": 14,
+	"observed_count": 14,
+	"transport": "accepted",
+	"verification": "mismatch",
+	"exceptions": [
+		{
+			"kind": "value_mismatch",
+			"id": "demo-moka",
+			"fields": {
+				"price_thb": {
+					"expected": 260,
+					"observed": 360
+				}
+			}
+		}
+	],
+	"receipt_id": "mock-price-001",
+	"observed_at": "2026-12-26T10:05:00Z",
+	"matched_count": 13
+}

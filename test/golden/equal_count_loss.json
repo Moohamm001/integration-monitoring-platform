@@ -1,0 +1,22 @@
+{
+	"run_id": "synthetic-catalog-001",
+	"checked_at": "2026-12-26T10:10:00Z",
+	"expected_count": 14,
+	"observed_count": 14,
+	"transport": "accepted",
+	"verification": "mismatch",
+	"exceptions": [
+		{
+			"kind": "missing",
+			"id": "demo-moka"
+		},
+		{
+			"kind": "duplicate",
+			"id": "demo-soap",
+			"occurrences": 2
+		}
+	],
+	"receipt_id": "mock-loss-001",
+	"observed_at": "2026-12-26T10:05:00Z",
+	"matched_count": 12
+}
