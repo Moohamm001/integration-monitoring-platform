@@ -1,8 +1,14 @@
 # Integration Monitoring · v0.2 TypeScript
 
-Local CLI for synthetic catalog reconciliation. Detect missing, unexpected, duplicate and changed rows even when counts match. No external services or credentials.
+Integration Monitoring helps integration engineers and QA teams check whether a catalog export arrived intact. It compares the source manifest with a simulated destination receipt by product ID, price and category, and reports missing, unexpected, duplicate or changed records.
 
-## เริ่มใช้งาน
+**Why check more than row counts?** In the demo, both files contain 14 rows. The destination lost `demo-moka` and repeated `demo-soap`. Only 12 products match uniquely, so the report flags a `mismatch`.
+
+A transport acknowledgement alone leaves verification `waiting`. Without a valid receipt, the run becomes `unverified` at the deadline. A valid receipt, even a late one, produces `verified` or `mismatch`. A local SQLite journal preserves each run across restarts and safely handles repeated events.
+
+**Scope.** This TypeScript CLI prototype uses synthetic data. It records retry intent for up to three total attempts without sending anything. The receipt digest tracks content and cannot authenticate the sender. There is no live integration, AI service or deployed application.
+
+## Quick start · เริ่มใช้งาน
 
 Use Node.js 24 LTS (tested on 24.24.0) and npm. From an extracted ZIP skip the first two lines.
 
